@@ -1,3 +1,7 @@
+## 2.0.1
+
+* The source repository moved to [github.com/softpixel-in/image_grids](https://github.com/softpixel-in/image_grids). No code changes.
+
 ## 2.0.0
 
 ### ⚠️ Breaking Changes
